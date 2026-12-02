@@ -385,6 +385,7 @@ section[id]{ scroll-margin-top:96px; }
   align-items:center;
 }
 .split-copy p{ color:var(--ink-soft); max-width:33em; }
+.split-copy .h2{ font-size:clamp(25px, 2.72vw, 35px); line-height:1.55; }
 .split-copy strong{ font-weight:500; color:var(--ink-2); }
 .split-visual{
   margin:0;
