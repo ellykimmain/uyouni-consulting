@@ -1,7 +1,8 @@
-# 우여니 병원 컨설팅 랜딩페이지
+# 유와이(uy.) 병원 컨설팅 랜딩페이지
 
-브랜드 디렉터 우여니의 병원 브랜딩·상담·동선 컨설팅 **문의 랜딩페이지**입니다.
+브랜드 디렉터 유와이(uy.)의 병원 브랜딩·상담·동선 컨설팅 **문의 랜딩페이지**입니다.
 순수 정적 사이트(HTML/CSS/JS)라 빌드 없이 Vercel에 바로 올릴 수 있습니다.
+UI는 미스트 캔버스 위에 반투명 유리 패널을 얹은 **리퀴드 글래스(Liquid Glass)** 톤입니다(2026-12-17 전면 리디자인).
 
 ```
 uyouni-consulting/
@@ -10,7 +11,7 @@ uyouni-consulting/
 ├── assets/
 │   ├── css/style.css
 │   ├── js/main.js          폼 검증 · FormSubmit 전송 · 성공/실패 화면
-│   └── img/                hero/desk 사진(jpg·webp), favicon
+│   └── img/                hero/desk 사진(jpg·webp), favicon(uy.)
 └── design/                 (배포와 무관) 스크린샷 캡처 스크립트
 ```
 
@@ -52,8 +53,9 @@ npx vercel --prod        # 프로젝트 루트(uyouni-consulting)에서 실행
 
 ## 수정할 때
 
-- 색·타이포: `assets/css/style.css` 상단 `:root` 변수
+- 색·타이포·유리 질감: `assets/css/style.css` 상단 `:root` 변수(`--glass-*`, `--brass`, `--canvas`)
 - 문구: `index.html` (섹션별 주석으로 구분)
+- 브랜드 마크: 헤더 `.brand-mark`·히어로 `.hero-monogram`(uy.) / 파비콘 `assets/img/favicon.svg`
 - 개인정보 수집 문구는 초안입니다. 실제 운영 정책에 맞게 `#consent-detail` 안의 내용을 확인해 주세요.
 
 ## 로컬 확인
