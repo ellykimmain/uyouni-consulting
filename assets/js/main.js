@@ -56,19 +56,24 @@
     });
   }
 
-  /* ---------- sticky mobile CTA hides over the form ---------- */
+  /* ---------- sticky mobile CTA hides over the form and the two-path choice ---------- */
   var mobileCta = document.querySelector(".mobile-cta");
   var contact = document.getElementById("contact");
   if (mobileCta && contact && "IntersectionObserver" in window) {
+    var zones = [contact, document.getElementById("diagnosis")].filter(Boolean);
+    var onScreen = [];
     var cio = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (e) {
-          mobileCta.classList.toggle("is-hidden", e.isIntersecting);
+          var i = onScreen.indexOf(e.target);
+          if (e.isIntersecting && i === -1) onScreen.push(e.target);
+          else if (!e.isIntersecting && i !== -1) onScreen.splice(i, 1);
         });
+        mobileCta.classList.toggle("is-hidden", onScreen.length > 0);
       },
       { threshold: 0.12 }
     );
-    cio.observe(contact);
+    zones.forEach(function (zone) { cio.observe(zone); });
   }
 
   /* ---------- form ---------- */
