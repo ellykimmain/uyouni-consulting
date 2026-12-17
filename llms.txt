@@ -1,0 +1,45 @@
+# 브랜드 디렉터 유와이 (uy.) — 병원 브랜딩 · 상담·동선 컨설팅
+
+> 기능보다 공감, 팔리는 병원의 마케팅. 병원의 가격 포지셔닝과 환자 동선, 매출을 만드는 상담 언어, AI 검색에 읽히는 구조까지 설계하는 1:1 컨설팅. 개원을 준비 중이거나 운영 중인 병원이 대상이다.
+
+- 운영: 브랜드 디렉터 유와이(uy.) · 서울 기반
+- 대상: 개원 예정 또는 운영 중인 병원의 원장·실장·마케팅 담당
+- 방식: 1:1 컨설팅(온라인 진행, 방문은 협의). 문의 폼에서 지역과 준비 단계를 확인한 뒤 상담 일정을 잡는다
+- 연재: 네이버 블로그 「기능보다 공감 : 팔리는 병원의 마케팅」
+- 문의: ellykimmain@gmail.com
+
+## 상품 · 서비스
+
+- [한 장 진단 (크몽)](https://kmong.com/gig/924622): 병원 블로그·상담을 A4 한 장으로 진단한다. 39,000원(크몽 결제 수수료 별도), 영업일 2일. 예약이 끊기는 지점 1곳, 살릴 강점 1개, 바꿀 문장 1개를 짚고 AI 검색·예약 동선 점검을 포함한다. 읽는 데 3분.
+- [1:1 컨설팅](https://uyouni-consulting.vercel.app/#contact): 진단에서 끝내지 않고 상담실에서 쓰는 문장까지 함께 고친다. 가격 포지셔닝·환자 동선 설계, 상담 언어 정리와 전환 검증, 현장 적용 순서와 지표 점검을 월 단위로 이어간다. 가격은 문의 후 협의(온라인·방문).
+
+## 컨설팅 영역
+
+- [가격 포지셔닝 · 환자 동선 설계](https://uyouni-consulting.vercel.app/#areas): 받기로 한 가격대에 맞는 공간 기대치, 문 앞 3초·대기·상담실까지의 동선 진단, 질환형·공장형·고가형 유형별 기준 세우기.
+- [매출을 만드는 상담 언어](https://uyouni-consulting.vercel.app/#areas): 첫 문장, 설명의 순서, 가격 안내 문장 정리. 상담 전환율을 재고 새는 단계를 찾으며, 원장과 실무진이 같은 말을 쓰게 만든다.
+- [마이크로 타깃팅](https://uyouni-consulting.vercel.app/#areas): 지역·시술·예산 단위로 타깃을 세분화하고, 채널마다 다른 문장을 같은 톤으로 쓰게 하며, 광고비가 새는 지점을 확인한다.
+- [AI 검색 · GEO 점검](https://uyouni-consulting.vercel.app/#areas): 검색에는 나오는데 AI 답변에서 빠지는 병원의 흔한 원인 세 가지 — 첫 화면이 통이미지, 지역·시간·시술명이 흩어져 있음, 예약 링크를 읽지 못함 — 을 진단하고, 병원 정보를 AI가 읽는 글자와 순서로 다시 세우는 설계안을 담는다.
+
+## 진행 방식
+
+1. [문의 접수](https://uyouni-consulting.vercel.app/#process): 남긴 내용을 읽고 1:1로 답변한 뒤 상담 일정을 잡는다. 병원명은 받지 않으며, 지역과 준비 단계만으로 문의할 수 있다.
+2. 진단: 문의·예약·상담의 흐름과 공간, 지금 쓰고 있는 문장을 살피고 AI 검색에 병원이 어떻게 읽히는지 함께 본다.
+3. 설계안: 가격 포지셔닝과 동선, 상담 언어를 문서로 정리하고 바로 적용할 문장까지 담는다.
+4. 적용과 점검: 현장 적용 순서를 잡고 이후 지표로 확인하며 필요한 부분을 다시 조정한다.
+
+## 이런 병원과 함께한다
+
+- 오픈을 앞두고 가격과 공간의 방향을 정해야 하는 병원
+- 상담 건수는 많은데 결제 전환율이 낮은 병원
+- 광고비는 늘었는데 문의의 질이 그대로인 병원
+- 원장과 실무진의 말이 서로 다른 병원
+
+## 페이지
+
+- [공식 랜딩페이지](https://uyouni-consulting.vercel.app/): 전체 서비스 소개와 1:1 컨설팅 문의 폼(성함·직책·현재 상태·지역·연락처·이메일·문의 내용)
+- [네이버 블로그 「기능보다 공감 : 팔리는 병원의 마케팅」](https://blog.naver.com/uyouniverse): 환자 동선, 상담 언어, 가격 포지셔닝에 관한 연재 글. 모바일 주소는 https://m.blog.naver.com/uyouniverse
+- [한 장 진단 구매 (크몽)](https://kmong.com/gig/924622)
+
+## English
+
+uy. (Brand Director Uyouni) is a Seoul-based hospital branding consultant. The practice designs price positioning, patient flow, consultation language, and AI-search (GEO) ready information structure for clinics that are opening or already operating in Korea. Services: a one-page diagnosis on Kmong (KRW 39,000, 2 business days) and 1:1 monthly consulting by inquiry. Contact: ellykimmain@gmail.com
