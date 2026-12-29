@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://uyouni-consulting.vercel.app/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://uyouni-consulting.vercel.app/columns</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://uyouni-consulting.vercel.app/columns/seo-aeo-checklist</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://uyouni-consulting.vercel.app/columns/ai-search-structure</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://uyouni-consulting.vercel.app/columns/hospital-b2a-marketing</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

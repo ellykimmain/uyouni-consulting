@@ -34,9 +34,17 @@
 - 광고비는 늘었는데 문의의 질이 그대로인 병원
 - 원장과 실무진의 말이 서로 다른 병원
 
+## 칼럼 (병원이 AI 검색에 읽히는 법)
+
+- [칼럼 아카이브](https://uyouni-consulting.vercel.app/columns): 병원이 AI 검색에 읽히는 법을 다룬 칼럼 세 편(SEO·AEO·GEO·B2A).
+- [1편 · 병원 블로그 AI 검색, 원장님이 먼저 점검할 8가지 SEO·AEO](https://uyouni-consulting.vercel.app/columns/seo-aeo-checklist) (2026-12-19): 검색되는 것과 선택받는 것은 다르다. SEO 4가지·AEO 4가지, 원장님이 직접 확인하는 점검 항목 8가지와 점검 방법, SEO·AEO·GEO의 차이.
+- [2편 · 병원 블로그, AI 검색에 추천되는 구조와 이미지 기준 4가지](https://uyouni-consulting.vercel.app/columns/ai-search-structure) (2026-12-24): GEO 점검 9~12번, 네이버 AI 슬롭 필터와 이미지 기준, 네이버 버드 활용 원칙, 오늘 시작할 고칠 순서 3단계.
+- [3편 · 환자보다 AI가 먼저 고른다, 병원 마케팅 B2A 전환 기준 3가지](https://uyouni-consulting.vercel.app/columns/hospital-b2a-marketing) (2026-12-26): 예전 B2C와 지금 B2A의 차이, 병원 B2A 실행 3단계(문장 통일·질문형 Q&A·근거 중심)와 체크리스트.
+
 ## 페이지
 
 - [공식 랜딩페이지](https://uyouni-consulting.vercel.app/): 전체 서비스 소개와 1:1 컨설팅 문의 폼(성함·직책·현재 상태·지역·연락처·이메일·문의 내용)
+- [칼럼 아카이브](https://uyouni-consulting.vercel.app/columns): 병원이 AI 검색에 읽히는 법 — SEO·AEO·GEO·B2A 칼럼 3편
 - [네이버 블로그 「기능보다 공감 : 팔리는 병원의 마케팅」](https://blog.naver.com/uyouniverse): 환자 동선, 상담 언어, 가격 포지셔닝에 관한 연재 글. 모바일 주소는 https://m.blog.naver.com/uyouniverse
 - [한 장 진단 구매 (크몽)](https://kmong.com/gig/924622)
 

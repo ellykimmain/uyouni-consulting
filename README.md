@@ -7,13 +7,26 @@ UI는 미스트 캔버스 위에 반투명 유리 패널을 얹은 **리퀴드 �
 ```
 uyouni-consulting/
 ├── index.html              랜딩페이지 (전체 한 페이지)
-├── vercel.json             Vercel 정적 배포 설정
+├── columns/                칼럼 아카이브(/columns)와 개별 칼럼 (clean URL)
+│   ├── index.html          → /columns
+│   ├── seo-aeo-checklist.html      → /columns/seo-aeo-checklist (1편)
+│   ├── ai-search-structure.html    → /columns/ai-search-structure (2편)
+│   └── hospital-b2a-marketing.html → /columns/hospital-b2a-marketing (3편)
+├── sitemap.xml · robots.txt · llms.txt
+├── vercel.json             Vercel 정적 배포 설정 (cleanUrls)
 ├── assets/
-│   ├── css/style.css
+│   ├── css/style.css       랜딩 스타일
+│   ├── css/columns.css     칼럼 아카이브·본문 스타일
 │   ├── js/main.js          폼 검증 · FormSubmit 전송 · 성공/실패 화면
-│   └── img/                hero/desk 사진(jpg·webp), favicon(uy.)
+│   └── img/                hero/desk 사진(jpg·webp), favicon(uy.), columns/ 칼럼 표지·도식
 └── design/                 (배포와 무관) 스크린샷 캡처 스크립트
 ```
+
+## 칼럼
+
+- 네이버 블로그 `uyouniverse`의 AI 검색 연재 3편을 옮긴 정적 페이지입니다. 각 글은 `Article` + `BreadcrumbList` JSON-LD, 자체 canonical, OpenGraph/Twitter 메타를 갖습니다.
+- 원문: 1편 `/224521573129` (2026-12-19), 2편 `/224529393134` (2026-12-24), 3편 `/224531417142` (2026-12-26).
+- 새 칼럼을 추가할 때는 `columns/<slug>.html`을 만들고 `sitemap.xml`·`llms.txt`, `/columns` 카드 목록에 더합니다.
 
 ## 문의 폼
 
